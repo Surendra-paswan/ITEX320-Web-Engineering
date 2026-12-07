@@ -21,7 +21,7 @@ export default function App() {
              <Profile/>
           </ProtectedRoute>
            }></Route>
-            <Route path="login" element={<Login />} />
+       <Route path="login" element={<Login />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
